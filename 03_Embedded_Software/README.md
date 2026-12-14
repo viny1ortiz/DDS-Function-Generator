@@ -101,7 +101,20 @@ the rotary encoder.
 The graphical interface provides visual feedback of
 the selected parameter and its current value.
 
-<!-- Insert photographs of the user interface here -->
+<p align="center">
+  <img src="images/ui_waveform.jpg" width="30%" />
+  <img src="images/ui_frequency.jpg" width="30%" />
+  <img src="images/ui_amplitude.jpg" width="30%" />
+</p>
+
+<p align="center">
+  <img src="images/ui_offset.jpg" width="30%" />
+  <img src="images/ui_duty_cycle.jpg" width="30%" />
+</p>
+
+<p align="center">
+  <em>Graphical user interface and waveform parameter adjustment.</em>
+</p>
 
 ## User Interface Development
 
