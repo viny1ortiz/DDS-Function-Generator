@@ -16,7 +16,37 @@ the complete instrument.
 
 ## System Block Diagram
 
-![System Architecture](system_block_diagram.png)
+
+```mermaid
+flowchart TD
+    UI[User Interface] <--> MCU[Microcontroller]
+
+    MCU -.-> DDS[DDS]
+    MCU -.-> SC[Analog Signal Conditioning]
+    MCU -.-> WR[Waveform Routing]
+    MCU -.-> OUT[Programmable Output Stage]
+
+    DDS --> RF[Reconstruction Filter]
+    RF --> SC
+    SC --> WR
+
+    WR -->|Sine / Triangle| OUT
+    WR -->|Square| SQ[Square-Wave Generation]
+
+    SQ --> OUT
+    OUT --> SIG[Signal Output]
+
+    PS[Power Supply and Voltage Regulation]
+
+    classDef digital fill:#dbeafe,stroke:#2563eb,color:#172554
+    classDef analog fill:#dcfce7,stroke:#16a34a,color:#14532d
+    classDef power fill:#fef3c7,stroke:#d97706,color:#78350f
+
+    class UI,MCU digital
+    class DDS,RF,SC,WR,SQ,OUT,SIG analog
+    class PS power
+```
+
 
 *Simplified functional block diagram of the developed 
 function generator.*
