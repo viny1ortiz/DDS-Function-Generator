@@ -25,7 +25,7 @@ experiments and future educational projects.
 **Project status:** Functional prototype developed. Final 
 characterization, validation, and documentation are ongoing.
 
-**Expected completion:** March 2027
+**Expected completion:** February 2027
 
 <!-- Add a photograph of the assembled device here -->
 
